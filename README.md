@@ -100,7 +100,7 @@ The pipeline creates one cleaned dataset and four Gold-layer analytical tables u
 Retail-Sales-ETL-Data-Analytics/
 │
 ├── 00_config.ipynb
-├── 01_data_ingestion.ipynb
+├── 01_data_ingestion_&_data_profiling.ipynb
 ├── 02_data_cleaning.ipynb
 ├── 03_aggregation_delta_tables.ipynb
 │
@@ -113,7 +113,7 @@ Retail-Sales-ETL-Data-Analytics/
 | Notebook | Purpose |
 |---|---|
 | `00_config.ipynb` | Stores project configurations and reusable helper functions. |
-| `01_data_ingestion.ipynb` | Loads raw retail sales data from AWS S3. |
+| `01_data_ingestion_&_data_profiling.ipynb` | Loads raw retail sales data from AWS S3 and performs data profiling. |
 | `02_data_cleaning.ipynb` | Performs data profiling, cleaning, and validation. |
 | `03_aggregation_delta_tables.ipynb` | Creates Gold analytical tables and performs revenue reconciliation. |
 
